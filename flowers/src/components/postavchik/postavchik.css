@@ -1,0 +1,23 @@
+.post{
+    max-width: 1500px;
+    margin: auto;
+    background-color: #3B181E;
+    color: white;
+    text-align: center;
+}
+.text-post h1{
+    font-weight: 100;
+    font-family: 'Times New Roman', Times, serif;
+    margin-bottom: 20px;
+}
+.text-post{
+    border-bottom: 1px solid white;
+    width: 200px;
+    margin-left: 600px;
+}
+.foofo{
+    margin-top: 20px;
+    padding-bottom: 60px;
+}
+
+

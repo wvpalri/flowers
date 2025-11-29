@@ -1,0 +1,65 @@
+.card2{
+    background-color: #3B181E;
+    max-width: 1500px;
+    height: 800px;
+    margin: auto;
+    display: flex;
+    color: white;
+}
+
+
+.minis2 img{
+    width: 650px;
+    height: 600px;
+    margin-left: 50px;
+    position: absolute;
+    z-index: 1;
+}
+
+.cardpart{
+    display: flex;
+}
+
+.minil{
+    padding-left: 70px;
+}
+
+.akis{
+    letter-spacing: 5px;
+    font-size: 50px;
+}
+
+.btn-Cards{
+    margin-top: 54px;
+    padding: 10px 20px 10px 20px; 
+    background: none;
+    border: none;
+    border: solid white;
+    color: white;
+}
+
+.piri{
+    padding-top: 30px;
+    
+}
+
+.linil{
+    padding-top: 20px;
+}
+
+.pustoy1{
+    width: 700px;
+    height: 600px;
+    border: 2px  solid white ;
+    position: relative;
+    z-index: 2;
+    margin-top: 10px;
+    margin-left: 90px;
+}
+
+.galereya img{
+    width: 123px;
+    height: 123px;
+    margin-left: 10px;
+    margin-top: 90px;
+}

@@ -1,0 +1,155 @@
+
+.catalog-conteiner {
+    max-width: 1500px;
+    height: 1000px;
+    margin: auto;
+    /* background-color: #58181A; */
+   background-color: #3B181E;
+    color: #FFFFFF; 
+    padding: 80px 40px;
+    font-family: Arial, sans-serif;
+    text-align: center;
+    box-shadow: -35px -45px 75px #3b181e;
+    position: relative;
+    box-sizing: border-box; 
+    overflow: hidden;
+}
+
+
+.catalog-conteiner::before {
+    content: "КАТАЛОГ УСЛУГ";
+    position: absolute;
+    top: 60px;
+    transform: translate(-50%, -50%);
+    font-size: 150px; 
+    font-weight: bold;
+    color: rgba(255, 255, 255, 0.04);
+    pointer-events: none;
+    z-index: 0;
+    white-space: nowrap;
+}
+
+.catalog-title {
+    font-size: 32px;
+    font-weight: 400;
+    text-transform: uppercase;
+    z-index: 1; 
+}
+.catalog-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 350px);
+    grid-template-rows: 365px 230px 170px 210px; 
+    gap: 8px; 
+    justify-content: center;
+    max-width: 1200px;
+    margin: 0 auto;
+    position: relative;
+    z-index: 1;
+}
+
+.services-card {
+    position: relative;
+    overflow: hidden;
+    cursor: pointer;
+  background-color: #3B181E;
+    transition: transform 0.3s ease;
+    box-sizing: border-box; 
+    display: flex;
+    flex-direction: column;
+}
+.service-image {
+    width: 100%;
+    height: 70%; 
+    object-fit: cover;
+    position: relative; 
+    transition: transform 0.5s ease;
+    z-index: 1; 
+}
+.service-text {
+    flex-grow: 1; 
+    padding: 15px 20px;
+    background-color: transparent; 
+}
+.service-text{
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    
+}
+.services-card:nth-child(1) .service-text,
+.services-card:nth-child(2) .service-text,
+.services-card:nth-child(3) .service-text,
+.services-card:nth-child(6) .service-text,
+.services-card:nth-child(5) .service-text,
+.services-card:nth-child(4) .service-text ,
+.services-card:nth-child(7) .service-text{
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    padding: 15px 20px;
+    background: linear-gradient(to top, rgba(0,0,0,0.8), rgba(0,0,0,0)); 
+    z-index: 3;
+}
+
+.service-number {
+    position: absolute;
+    top: 15px;
+    left: 15px;
+    font-size: 20px;
+    font-weight: bold;
+    color: #FFFFFF;
+    z-index: 3;
+    border-bottom: 1px solid #FFFFFF; 
+    line-height: 1.1;
+    padding-bottom: 5px;
+    width: 30px; 
+}
+
+.services-card:nth-child(1){
+    width: 350px;
+    height: 280px;
+    border: 1px solid white;
+    padding: 15px;
+}
+.services-card:nth-child(2) {
+    width: 350px;
+    height: 630px;
+    grid-area: 1 / 2 / span 2 / span 1; 
+    border: 1px solid #ecf0f2; 
+    padding: 15px; 
+    position: relative;
+   
+}
+.services-card:nth-child(2) {
+    grid-area: 1 / 2 / span 3 / span 1; 
+}
+.services-card:nth-child(3){
+
+border: 1px solid white;
+padding: 15px;
+}
+.services-card:nth-child(4){
+  width: 350px;
+  height: 250px;
+  border: 1px solid white;
+  padding: 15px;
+  position: relative;
+ 
+}
+.services-card:nth-child(5){
+    width: 350px;
+    height: 280;
+    border: 1px solid white;
+    padding: 15px;
+}
+.services-card:nth-child(6){
+    width: 350px;
+    height: 280px;
+    border: 1px solid white ;
+    padding: 15px;
+}
+.services-card:nth-child(7){
+    width: 350px;
+    height: 280px;
+    border: 1px solid white;
+    padding: 15px;
+}

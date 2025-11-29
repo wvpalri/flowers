@@ -1,0 +1,28 @@
+.footer{
+    max-width: 1500px;
+    height: 150px;
+    margin: auto;
+    background-color: #3B181E;
+}
+.footer-menu a{
+    color: white;
+    opacity: 0.5;
+    text-decoration: none;
+    margin-left: 110px;
+
+}
+.fotoo{
+    margin-top: 15px;
+    padding-left: 620px;
+}
+.fotoo img{
+    margin-top: 30px;
+    margin-left: 30px;
+}
+.footer{
+      border-top: 1px solid slategrey;
+      /* margin-bottom: 20px; */
+}
+.footer-menu{
+    margin-top: 30px;
+}

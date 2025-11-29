@@ -1,0 +1,73 @@
+.header{
+    max-width: 1500px;
+    height: 810px;
+    margin: 0 auto;
+      background-image: url(../../assets/backraynd.header.jpg);
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+}
+.header-menu{
+    display: flex;
+    padding-left: 50px;
+}
+.header-menu a{
+    padding-left: 90px;
+    padding-top: 40px;
+    text-decoration: none;
+    color: white;
+    font-size: 15px;
+}
+.header-namber{
+    color: white;
+    padding-top: 40px;
+    padding-left: 90px;
+}
+.header-text p{
+    color: white;
+   text-align: center;
+    padding-top: 180px;
+    font-size: 95px;
+    font-weight: 100;
+   /* font-family: serif; */
+}
+.photo-vesna{
+    padding-top: 30px;
+}
+.mini-blok{
+    background-color: black;
+    color: white;
+    margin-top: 30px;
+    margin-left: 630px;
+    padding-top: 40px;
+    width: 160px;
+    height: 50px;
+    display: flex;
+    border:  1px solid #afaeae;
+    box-sizing: border-box;
+    padding: 8px;
+    text-align: center;
+    font-family: sans-serif;
+    opacity: 0.5;
+}
+.mini-blok button{
+    color: white;
+    background: none;
+    padding-left: 15px;
+    border: none;
+}
+.mishka img{
+   margin-left: 690px;
+   margin-bottom: 30px;
+}
+.insta img{
+    margin-left: 40px;
+}
+.insta h6{
+    color: white;
+    padding-left: 1400px;
+    margin-top: -90px;
+    writing-mode: vertical-rl;
+    font-size: 10px;
+}
+

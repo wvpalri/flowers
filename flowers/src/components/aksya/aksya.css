@@ -1,0 +1,45 @@
+.conteiner{
+    max-width: 1500px;
+    height: 800px;
+    margin: auto;
+    display: flex;
+    gap: 120px;
+    padding-left: 100px;
+    background-color: #3B181E;
+    color: white;
+    font-weight: 100;
+}
+    
+.aksya-text{
+    padding-top:150px;
+}
+.aksya-text button{
+    color: white;
+    border: 1px solid white;
+    width: 180px;
+    height: 50px;
+    background: none;
+    margin-top: 20px;
+}
+.aksya-text p{
+    margin-top: 20px;
+}
+.aksya-text h1{
+    border-bottom: 1px solid white;
+    width: 50px;
+}
+.border{
+    width: 700px;
+    height: 400px;
+    border: 1px solid white;
+    z-index: 2;
+    position: relative;
+    bottom: 370px;
+    left: 20px;
+
+}
+.image-aksya{
+    z-index: 2;
+}
+
+
